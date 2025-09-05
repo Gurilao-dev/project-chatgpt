@@ -1,0 +1,33 @@
+{
+  "name": "firebase-login-sim",
+  "version": "1.0.0",
+  "description": "Simulador simples de cadastro/login com edição/remoção usando Node.js (Express) + Firestore (Firebase Admin).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "node",
+    "express",
+    "firebase",
+    "firestore",
+    "login",
+    "simulacao"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.19.2",
+    "firebase": "^12.2.1",
+    "firebase-admin": "^12.6.0",
+    "helmet": "^7.1.0",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
